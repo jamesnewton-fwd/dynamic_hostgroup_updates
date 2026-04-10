@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run update_hostgroup.py",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/update_hostgroup.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--api-key", "yiul-wxlsd-5rz4",
+        "--network-id", "229706",
+        "--query-id", "Q_08cd3c716074d45a2eefc0ec727ada419862d61f",
+        "--host-group-name", "my-host-group"
+      ]
+    }
+  ]
+}
